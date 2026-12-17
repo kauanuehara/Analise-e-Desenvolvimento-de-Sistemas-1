@@ -7,7 +7,6 @@
 
 ## Integrantes
 - Kauan
-- Beatriz
 - Maria Eduarda
 - Luan
 - Isis
