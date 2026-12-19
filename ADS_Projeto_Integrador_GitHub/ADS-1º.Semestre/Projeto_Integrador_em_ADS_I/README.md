@@ -1,5 +1,4 @@
 # Projeto Integrador em ADS I
 
-Adicionar relatórios, pesquisas, protótipos, versões e demais entregas do Projeto Integrador.
-
-Organize os arquivos por atividade ou etapa, utilizando nomes claros e mantendo as versões finais identificadas.
+Durante as aulas de Projeto Integrador, aprendi sobre o desenvolvimento de um sistema de gestão de academias. Estudamos como organizar informações de alunos, controlar matrículas, acompanhar pagamentos e gerenciar as atividades da academia. Também compreendi como um sistema pode facilitar o trabalho dos funcionários e melhorar a organização do estabelecimento.
+Além disso, desenvolvi habilidades de pesquisa, planejamento e trabalho em equipe, colocando em prática os conhecimentos adquiridos no curso de Análise e Desenvolvimento de Sistemas.
